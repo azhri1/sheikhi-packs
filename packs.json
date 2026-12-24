@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mushaf",
+    "zip": "mushaf.zip",
+    "bytes": 59588316,
+    "sha256": "1accf7a6899939e9aecb481ef3573b412660f25a0c308c6793f62726a2ef0a52",
+    "primary_url": "https://github.com/azhri1/sheikhi-packs/releases/download/packs/mushaf.zip",
+    "mirrors": []
+  },
+  {
+    "id": "speech",
+    "zip": "speech.zip",
+    "bytes": 32152807,
+    "sha256": "cbddfbce817b1a1d0a0134ddf19748284e9b6437ae8d2d860f755dbb9daa5a72",
+    "primary_url": "https://github.com/azhri1/sheikhi-packs/releases/download/packs/speech.zip",
+    "mirrors": []
+  },
+  {
+    "id": "audio",
+    "zip": "audio.zip",
+    "bytes": 4033665,
+    "sha256": "04b7d41818524e2cba417445cfa730863891d676012cee72921ebb8963a8458d",
+    "primary_url": "https://github.com/azhri1/sheikhi-packs/releases/download/packs/audio.zip",
+    "mirrors": []
+  }
+]
